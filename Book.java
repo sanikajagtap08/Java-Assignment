@@ -60,8 +60,10 @@ public class Book {
 		setBookId(sc.nextInt());
 		System.out.println("Enter book name");
 		setBookName(sc.next());
+		sc.nextLine();
 		System.out.println("Enter book type");
 		setBookType(sc.next());
+		sc.nextLine();
 		System.out.println("Enter book price");
 		setPrice(sc.nextDouble());
 	}
