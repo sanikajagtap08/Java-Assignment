@@ -1,7 +1,5 @@
 package com.tka.constructor_2;
 
-import java.util.Scanner;
-
 public class Counter {
 	private static int count = 0;
 
