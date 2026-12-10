@@ -5,13 +5,14 @@ public class ConstructorBook {
   private String author;
   private double price;
   
-   ConstructorBook(String t, String a) {
+  public ConstructorBook(String t, String a) {
 	setTitle(t);
 	setAuthor(a);
+	  setPrice(100);
 	displayData();
 }
    
-   ConstructorBook(String t, String a, double p) {
+   public ConstructorBook(String t, String a, double p) {
 		setTitle(t);
 		setAuthor(a);
 		setPrice(p);
