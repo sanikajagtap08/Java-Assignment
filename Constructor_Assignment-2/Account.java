@@ -9,14 +9,14 @@ public class Account {
 	public Account() {
 		acceptData();
 		validation();
-//	displayData();
+
 	}
 
 	public Account(long accNum, double b) {
 		setAccountNumber(accNum);
 		setBalance(b);
 		validation();
-//	displayData();
+
 	}
 
 	public long getAccountNumber() {
@@ -38,7 +38,7 @@ public class Account {
 	public void validation() {
 
 		if (getAccountNumber() <= 0 || getBalance() <= 0) {
-			System.out.println("Enter valid data. Balance cannot be negative ");
+			System.out.println("Enter valid data.Balance must be greater than zero. Balance cannot be negative ");
 		} else {
 			displayData();
 		}
