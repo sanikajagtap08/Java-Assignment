@@ -5,6 +5,7 @@ import java.util.Scanner;
 public class Account {
 	private long accountNumber;
 	private double balance;
+	private Scanner sc = new Scanner(System.in);
 
 	public Account() {
 		acceptData();
@@ -45,8 +46,7 @@ public class Account {
 	}
 
 	public void acceptData() {
-		Scanner sc = new Scanner(System.in);
-
+		
 		System.out.println("Enter account number");
 		setAccountNumber(sc.nextLong());
 		System.out.println("Enter balance");
