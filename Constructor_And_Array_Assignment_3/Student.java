@@ -3,6 +3,8 @@ package com.tka.constructor_and_array_task;
 import java.util.Scanner;
 
 public class Student {
+	 private static Scanner sc = new Scanner(System.in);
+
 	private String name;
 	private int age;
 	private String city, gender;
@@ -53,8 +55,6 @@ public class Student {
 	}
 
 	public void acceptStudentData() {
-		Scanner sc = new Scanner(System.in);
-
 		System.out.println("Enter Student name");
 		setName(sc.next());
 		System.out.println("Enter student age");
