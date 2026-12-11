@@ -70,6 +70,6 @@ public class Student {
 		System.out.println("Student name:" + getName());
 		System.out.println("Student age:" + getAge());
 		System.out.println("Student city:" + getCity());
-		System.out.println("Enter gender:" + getGender());
+		System.out.println("Student gender:" + getGender());
 	}
 }
