@@ -19,7 +19,6 @@ public class Student {
 		setAge(a);
 		setCity(c);
 		setGender(g);
-		showStudentData();
 	}
 
 	public String getName() {
