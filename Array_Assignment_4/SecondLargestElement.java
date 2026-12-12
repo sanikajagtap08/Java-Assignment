@@ -20,7 +20,7 @@ public class SecondLargestElement {
 	}
 
 	public void secodLargestElementInArray(int sl[]) {
-		int largest = sl[0], second_largest = sl[0];
+		int largest =Integer.MIN_VALUE, second_largest =Integer.MIN_VALUE;
 		for (int i = 0; i < sl.length; i++) {
 			if (sl[i] > largest) {
 				second_largest = largest;
@@ -33,7 +33,7 @@ public class SecondLargestElement {
 	}
 
 	public void secodSmallestElementInArray(int sm[]) {
-		int smallest = sm[0], second_smallest = sm[0];
+		int smallest =Integer.MAX_VALUE, second_smallest =Integer.MAX_VALUE;
 		for (int i = 0; i < sm.length; i++) {
 			if (sm[i] < smallest) {
 				second_smallest = smallest;
@@ -42,6 +42,6 @@ public class SecondLargestElement {
 				second_smallest = sm[i];
 			}
 		}
-		System.out.println("Second smallet element = " + second_smallest);
+		System.out.println("Second smallest element = " + second_smallest);
 	}
 }
