@@ -5,6 +5,6 @@ public class StudentMain {
 		Student student = new Student();
 		System.out.println("-------------");
 		Student student1 = new Student("Radha", 23, "Nagpur", "Female");
-
+        student1.showStudentData();
 	}
 }
