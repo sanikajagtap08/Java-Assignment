@@ -4,10 +4,9 @@ import com.tka.practice_5.Employee;
 
 public class EmployeeArrayMain {
 public static void main(String[] args) {
-	EmployeeArray emp[] = new EmployeeArray[5];
-	EmployeeArray employe =new EmployeeArray();
 	
 	EmployeeArray.enteredEmployedata();
+	System.out.println("-------------------");
 	System.out.println("Original employee list");
 	EmployeeArray.displayStudentData();
 	
