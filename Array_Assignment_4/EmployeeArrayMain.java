@@ -1,7 +1,5 @@
 package com.tka.practice_array_2;
 
-import com.tka.practice_5.Employee;
-
 public class EmployeeArrayMain {
 public static void main(String[] args) {
 	
