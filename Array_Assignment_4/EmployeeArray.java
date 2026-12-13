@@ -100,6 +100,7 @@ public class EmployeeArray {
 	public void acceptEmployeeData() {
 		System.out.println("Enter employee Id");
 		setEmpId(sc.nextInt());
+		 sc.nextLine();
 		System.out.println("Enter employee name");
 		setEmpName(sc.next());
 		sc.nextLine();
