@@ -102,7 +102,7 @@ public class EmployeeArray {
 		setEmpId(sc.nextInt());
 		System.out.println("Enter employee name");
 		setEmpName(sc.next());
-		sc.nextInt();
+		sc.nextLine();
 		System.out.println("Enter employee age");
 		setEmpAge(sc.nextInt());
 		System.out.println("Enter employee salary");
