@@ -5,18 +5,13 @@ public class NetflixMain {
 		Netflix netflix = new Netflix();
 		Netflix netflix1= new Netflix(101,"Ram","ABCD",149);
 		Netflix.addNetflix(netflix1);
-         System.out.println("-------------");
-
-//		Netflix.enteredNetflixData();
-//		Netflix.showNetflixData();
-//		
+         System.out.println("-------------");	
 		
 		Netflix.showMenu();
 		System.out.println("Sorted array by subscription");
 		System.out.println("---------------");
 		Netflix.sortBySubcriptionDes();
 		Netflix.showNetflixData();
-//	netflix.acceptProperties();
-//	netflix.displayData();
+
 	}
 }
