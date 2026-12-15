@@ -86,7 +86,12 @@ private double subscription;
   }
   
   public static void addNetflix(Netflix netflix) {
-	  n[index++]=netflix;
+	  if(index<n.length) {
+		  n[index++]=netflix;
+	  }else {
+		  System.out.println("Customer list is full(max 10 customers)");
+	  }
+	  
   }
   
   public static void searchCustomer() {
@@ -125,7 +130,6 @@ public static void deleteCustomer() {
 			  
 		  }
 	  }
-
 }
   
   public static void showMenu() {
@@ -179,14 +183,19 @@ public static void deleteCustomer() {
 	  setUserId(sc.nextInt());
 	  sc.nextLine();
 	  System.out.println("Enter User Name");
-	  setUserName(sc.next());
-	  sc.nextLine();
+	  setUserName(sc.nextLine());
 
 	  System.out.println("Enter Movie name");
-	  setMovieName(sc.next());
-	  sc.nextLine();
+	  setMovieName(sc.nextLine());
+	 
 	  System.out.println("Enter subscrption (149 / 199 / 499 / 649)");
-	  setSubscription(sc.nextDouble());
+
+	  double sub = sc.nextDouble();
+	  if (sub == 149 || sub == 199 || sub == 499 || sub == 649) {
+		  setSubscription(sub);
+	  } else {
+		  System.out.println("Invalid subscription! Only 149, 199, 499, or 649 allowed.");
+	  }
   }
   
   public void displayData() {
