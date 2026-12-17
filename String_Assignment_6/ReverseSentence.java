@@ -55,11 +55,11 @@ public class ReverseSentence {
 		String result = "";
 		for (int i = 0; i < s.length(); i++) {
 			char ch = s.charAt(i);
-			if (ch >= 'A' && ch <= 'Z' || ch >= 'a' && ch <= 'z' || ch >= 0 && ch <= 9 || ch == ' ') {
+			if (ch >= 'A' && ch <= 'Z' || ch >= 'a' && ch <= 'z' || ch >= '0' && ch <= '9' || ch == ' ') {
 				result = result + ch;
 			}
 		}
-		System.out.println(result + " ");
+		System.out.println(result);
 	}
 	
 	public void capitalizeFirstLetter(String s) {
