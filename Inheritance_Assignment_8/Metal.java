@@ -3,7 +3,6 @@ package com.tka.inheritance_task_1;
 import java.util.Scanner;
 
 public class Metal {
-	private static Scanner sc = new Scanner(System.in);
 	private String name;
 	private String color;
 	private double weight;
@@ -44,7 +43,7 @@ public class Metal {
 		this.weight = weight;
 	}
 
-	public void acceptMetalData() {
+	public void acceptMetalData(Scanner sc) {
 		System.out.println("Enter name of metal");
 		setName(sc.nextLine());
 		System.out.println("Enter color of metal");
