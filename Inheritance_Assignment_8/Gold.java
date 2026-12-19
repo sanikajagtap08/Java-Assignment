@@ -3,7 +3,6 @@ package com.tka.inheritance_task_1;
 import java.util.Scanner;
 
 public class Gold extends Metal {
-	private static Scanner sc = new Scanner(System.in);
 
 	private int karat;
 	private double ratePerGram;
@@ -34,8 +33,8 @@ public class Gold extends Metal {
 		this.ratePerGram = ratePerGram;
 	}
 
-	public void acceptGoldData() {
-		acceptMetalData();
+	public void acceptGoldData(Scanner sc) {
+		acceptMetalData(sc);
 		System.out.println("Enter karat");
 		setKarat(sc.nextInt());
 		System.out.println("Enter rate per gram");
