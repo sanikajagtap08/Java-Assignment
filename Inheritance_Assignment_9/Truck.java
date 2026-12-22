@@ -13,8 +13,8 @@ public class Truck extends Vehicle{
 		super();
 	}
 	 
-	 public Truck(double loadCapacity, int numberOfWheels) {
-		super();
+	 public Truck(double loadCapacity, int numberOfWheels,String model, String brand, double price) {
+		super(model,brand,price);
 		this.loadCapacity = loadCapacity;
 		this.numberOfWheels = numberOfWheels;
 	}
