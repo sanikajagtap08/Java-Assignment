@@ -2,31 +2,34 @@ package com.tka.inheritance_task_2;
 
 import java.util.Scanner;
 
-public class ElectricalAutoRickshaw extends AutoRickshaw{
+public class ElectricalAutoRickshaw extends AutoRickshaw {
 //	private static Scanner sc = new Scanner(System.in);
 	private double batteryCapacity;
 	private double chargingTime;
-	
-	
+
 	public ElectricalAutoRickshaw() {
 		super();
 	}
-	
-	public ElectricalAutoRickshaw(double batteryCapacity, double chargingTime) {
-		super();
+
+	public ElectricalAutoRickshaw(double batteryCapacity, double chargingTime, int passengerCapacity,
+			boolean hasMeter) {
+		super(passengerCapacity, hasMeter);
 		this.batteryCapacity = batteryCapacity;
 		this.chargingTime = chargingTime;
 	}
-	
+
 	public double getBatteryCapacity() {
 		return batteryCapacity;
 	}
+
 	public void setBatteryCapacity(double batteryCapacity) {
 		this.batteryCapacity = batteryCapacity;
 	}
+
 	public double getChargingTime() {
 		return chargingTime;
 	}
+
 	public void setChargingTime(double chargingTime) {
 		this.chargingTime = chargingTime;
 	}
