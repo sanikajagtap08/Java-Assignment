@@ -43,7 +43,7 @@ public class AutoRickshaw extends Vehicle{
 		acceptVehicleData(sc);
 		System.out.println("Enter passenger capacity of auto");
 		setPassengerCapacity(sc.nextInt());
-		System.out.println("Enter has meter or not");
+		System.out.println("Has meter?");
 		setHasMeter(sc.nextBoolean());
 		sc.nextLine();
 	}
