@@ -8,15 +8,13 @@ public class AutoRickshaw extends Vehicle{
 	private int passengerCapacity;
 	private boolean hasMeter;;
 	
-
 	public AutoRickshaw() {
 		super();
 		
 	}
 	
-
-	public AutoRickshaw(int passengerCapacity, boolean hasMeter) {
-		super();
+	public AutoRickshaw(int passengerCapacity, boolean hasMeter,String model, String brand, double price) {
+		super(model, brand, price);
 		this.passengerCapacity = passengerCapacity;
 		this.hasMeter = hasMeter;
 	}
@@ -51,6 +49,6 @@ public class AutoRickshaw extends Vehicle{
 	public void displayAutoData() {
 		displayVehicleData();
 		System.out.println("Passenger capacity:"+getPassengerCapacity());
-		System.out.println("Has meter:"+isHasMeter());
+		System.out.println("Has Meter:"+isHasMeter());
 	}
 }
