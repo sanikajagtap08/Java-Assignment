@@ -13,8 +13,9 @@ public class ElectricalCar extends Car{
 		super();
 	}
 
-	public ElectricalCar(int seatingCapacity, boolean hasSunRoof, double batteryCapacity, double chargingTime) {
-		super(seatingCapacity, hasSunRoof);
+	public ElectricalCar(int seatingCapacity, boolean hasSunRoof, String model, String brand, double price,
+			double batteryCapacity, double chargingTime) {
+		super(seatingCapacity, hasSunRoof, model, brand, price);
 		this.batteryCapacity = batteryCapacity;
 		this.chargingTime = chargingTime;
 	}
