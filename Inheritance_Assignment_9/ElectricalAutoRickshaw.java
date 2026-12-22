@@ -12,8 +12,8 @@ public class ElectricalAutoRickshaw extends AutoRickshaw {
 	}
 
 	public ElectricalAutoRickshaw(double batteryCapacity, double chargingTime, int passengerCapacity,
-			boolean hasMeter) {
-		super(passengerCapacity, hasMeter);
+			boolean hasMeter, String model, String brand, double price) {
+		super(passengerCapacity, hasMeter, model, brand, price);
 		this.batteryCapacity = batteryCapacity;
 		this.chargingTime = chargingTime;
 	}
