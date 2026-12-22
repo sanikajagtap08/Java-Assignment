@@ -9,8 +9,8 @@ public class Car extends Vehicle{
 	private boolean hasSunRoof;
 	
 	
-	public Car(int seatingCapacity, boolean hasSunRoof) {
-		super();
+	public Car(int seatingCapacity, boolean hasSunRoof,String model, String brand, double price) {
+		super(model, brand, price);
 		this.seatingCapacity = seatingCapacity;
 		this.hasSunRoof = hasSunRoof;
 	}
