@@ -11,8 +11,8 @@ public class ElectricalBike extends Bike {
 		super();
 	}
 
-	public ElectricalBike(double batteryCapacity, double chargingTime) {
-		super();
+	public ElectricalBike(double batteryCapacity, double chargingTime, String bikeType, int engineCC) {
+		super(bikeType, engineCC);
 		this.batteryCapacity = batteryCapacity;
 		this.chargingTime = chargingTime;
 	}
