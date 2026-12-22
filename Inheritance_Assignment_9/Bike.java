@@ -11,9 +11,9 @@ public class Bike extends Vehicle{
 	public Bike() {
 		super();
 	}
-	
-	public Bike(String bikeType, int engineCC) {
-		super();
+
+	public Bike(String bikeType, int engineCC,String model, String brand, double price) {
+		super(model, brand, price);
 		this.bikeType = bikeType;
 		this.engineCC = engineCC;
 	}
@@ -43,6 +43,6 @@ public class Bike extends Vehicle{
     public void displayBikeData() {
     	 displayVehicleData();
     	 System.out.println("Bike Type:"+getBikeType());
-    	 System.out.println("Bike Enginee Capacity:"+getEngineCC());
+    	 System.out.println("Bike Engine Capacity:"+getEngineCC());
     }
 }
