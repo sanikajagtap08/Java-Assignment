@@ -1,4 +1,4 @@
-package com.tka.has_a_relation_task1;
+package com.tka.inheritance_task_3;
 
 import java.util.Scanner;
 
@@ -10,8 +10,8 @@ public class LandLinePhone extends Phone {
 		super();
 	}
 
-	public LandLinePhone(String dialType, String connectionType) {
-		super();
+	public LandLinePhone(String dialType, String connectionType,String brand, String color, String phoneNumber, double price) {
+		super(brand, color, phoneNumber, price);
 		setDialType(dialType);
 		setConnectionType(connectionType);
 	}
