@@ -1,34 +1,32 @@
-package com.tka.has_a_relation_task1;
+package com.tka.inheritance_task_3;
 
 import java.util.Scanner;
 
 public class Phone {
-//	private static Scanner sc = new Scanner(System.in);
 
-	private String Brand;
+	private String brand;
 	private String color;
-	private long phoneNum;
+	private String phoneNum;
 	private double price;
 
 	public Phone() {
 		super();
-		// TODO Auto-generated constructor stub
 	}
 
-	public Phone(String brand, String color, long phoneNum, double price) {
+	public Phone(String brand, String color, String phoneNum, double price) {
 		super();
-		Brand = brand;
+		setBrand(brand);
 		setColor(color);
 		setPhoneNum(phoneNum);
 		setPrice(price);
 	}
 
 	public String getBrand() {
-		return Brand;
+		return brand;
 	}
 
 	public void setBrand(String brand) {
-		Brand = brand;
+		this.brand = brand;
 	}
 
 	public String getColor() {
@@ -39,11 +37,11 @@ public class Phone {
 		this.color = color;
 	}
 
-	public long getPhoneNum() {
+	public String getPhoneNum() {
 		return phoneNum;
 	}
 
-	public void setPhoneNum(long phoneNum) {
+	public void setPhoneNum(String phoneNum) {
 		this.phoneNum = phoneNum;
 	}
 
@@ -61,8 +59,8 @@ public class Phone {
 		System.out.println("Enter color");
 		setColor(sc.nextLine());
 		System.out.println("Enter phone number");
-		setPhoneNum(sc.nextLong());
-		sc.nextLine();
+		setPhoneNum(sc.nextLine());
+		
 		System.out.println("Enter price");
 		setPrice(sc.nextDouble());
 		sc.nextLine();
