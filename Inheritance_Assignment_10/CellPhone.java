@@ -1,4 +1,4 @@
-package com.tka.has_a_relation_task1;
+package com.tka.inheritance_task_3;
 
 import java.util.Scanner;
 
@@ -8,8 +8,8 @@ public class CellPhone extends Phone{
   public CellPhone() {
 	super();
   }
-  public CellPhone(String simType, String networkType) {
-	super();
+  public CellPhone(String simType, String networkType,String brand, String color, String phoneNumber, double price) {
+	super(brand, color, phoneNumber, price);
 	setSimType(simType);
 	setNetworkType(networkType);
   }
