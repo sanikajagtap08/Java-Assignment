@@ -1,4 +1,4 @@
-package com.tka.has_a_relation_task1;
+package com.tka.inheritance_task_3;
 
 import java.util.Scanner;
 
@@ -10,8 +10,8 @@ public class SmartPhone extends Phone{
 		super();
 	}
 
-	public SmartPhone(int storage, int ram) {
-		super();
+	public SmartPhone(int storage, int ram,String brand, String color, String phoneNumber, double price) {
+		super(brand, color, phoneNumber, price);
 		setStorage(storage);
 		setRam(ram);
 	}
@@ -38,6 +38,7 @@ public class SmartPhone extends Phone{
 		setStorage(sc.nextInt());
 		System.out.println("Enter ram");
 		setRam(sc.nextInt());
+		sc.nextLine();
 	}
 
 	public void displaySmartPhoneData() {
