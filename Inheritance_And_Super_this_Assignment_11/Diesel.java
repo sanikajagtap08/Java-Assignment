@@ -3,7 +3,7 @@ package com.tka.super_this;
 import java.util.Scanner;
 
 public class Diesel extends Fuel {
-	private static Scanner sc = new Scanner(System.in);
+//	private static Scanner sc = new Scanner(System.in);
 
 	private double density;
 
@@ -20,13 +20,13 @@ public class Diesel extends Fuel {
 
 	}
 
-	public Diesel(double density) {
-		super();
+	public Diesel(String type, int quantity, double pricePerLiter, double density) {
+		super(type, quantity, pricePerLiter);
 		this.density = density;
 	}
 
-	public void acceptDieselData() {
-		acceptFuelData();
+	public void acceptDieselData(Scanner sc) {
+		acceptFuelData(sc);
 		System.out.println("Enter density of diesel");
 		setDensity(sc.nextDouble());
 	}
