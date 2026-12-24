@@ -3,7 +3,7 @@ package com.tka.super_this;
 import java.util.Scanner;
 
 public class CNG extends Fuel {
-	private static Scanner sc = new Scanner(System.in);
+//	private static Scanner sc = new Scanner(System.in);
 	private double price;
 
 	public CNG() {
@@ -24,15 +24,15 @@ public class CNG extends Fuel {
 		this.price = price;
 	}
 
-	public void acceptCNGData() {
-		acceptFuelData();
+	public void acceptCNGData(Scanner sc) {
+		acceptFuelData(sc);
 		System.out.println("Enter price of CNG");
 		setPrice(sc.nextDouble());
 	}
 
 	@Override
 	public String toString() {
-		return "CNG [price=" + price + ", " + super.toString()  + "]";
+		return "CNG [price=" + price +", "+ super.toString() +  "]";
 	}
 
 }
