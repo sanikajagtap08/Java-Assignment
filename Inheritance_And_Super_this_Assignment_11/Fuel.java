@@ -3,7 +3,7 @@ package com.tka.super_this;
 import java.util.Scanner;
 
 public class Fuel {
-	private static Scanner sc = new Scanner(System.in);
+//	private static Scanner sc = new Scanner(System.in);
 	private String type;
 	private int quantity;;
 	private double pricePerLiter;
@@ -44,7 +44,7 @@ public class Fuel {
 		this.pricePerLiter = pricePerLiter;
 	}
 
-	public void acceptFuelData() {
+	public void acceptFuelData(Scanner sc) {
 		System.out.println("Enter type of fuel");
 		setType(sc.nextLine());
 		System.out.println("Enter quantity of fuel (in litres)");
