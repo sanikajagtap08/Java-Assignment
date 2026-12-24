@@ -32,7 +32,7 @@ public class CNG extends Fuel {
 
 	@Override
 	public String toString() {
-		return "CNG [price=" + price + super.toString() + ", " + super.toString() + "]";
+		return "CNG [price=" + price + ", " + super.toString()  + "]";
 	}
 
 }
