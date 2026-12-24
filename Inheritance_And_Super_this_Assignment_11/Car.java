@@ -28,7 +28,7 @@ public class Car extends Vehicle {
 		this.seatingCapacity = seatingCapacity;
 	}
 
-	public boolean getHasSunRoof() {
+	public boolean isHasSunRoof() {
 		return hasSunRoof;
 	}
 
