@@ -75,7 +75,7 @@ public class Vehicle {
 		setPrice(sc.nextDouble());
 		sc.nextLine();
 
-		fuel.acceptFuelData();
+		fuel.acceptFuelData(sc);
 		tyre.acceptTyreData(sc);
 	}
 
