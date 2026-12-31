@@ -28,6 +28,10 @@ public class Square extends GeoShape {
 		super.acceptGeoData(sc);
 		System.out.println("Enter side of square");
 		setSide(sc.nextDouble());
+		sc.nextLine();
+
+		setArea(getSide()*getSide());
+		setPerimeter(4 * getSide());
 	}
 
 	@Override
