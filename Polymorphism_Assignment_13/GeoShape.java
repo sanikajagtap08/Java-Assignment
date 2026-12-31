@@ -47,12 +47,6 @@ public class GeoShape {
 		System.out.println("Enter Shape name");
 		setShapeName(sc.next());
 		
-		System.out.println("Enter area");
-		setArea(sc.nextDouble());
-		sc.nextLine();
-		System.out.println("Enter perimeter");
-		setPerimeter(sc.nextDouble());
-		sc.nextLine();
 	}
 
 	public void displayGeoData() {
