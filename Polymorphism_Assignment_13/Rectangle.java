@@ -42,6 +42,8 @@ public class Rectangle extends GeoShape {
 		setWidth(sc.nextDouble());
 		sc.nextLine();
 
+		setArea(getLength() * getWidth());
+	   setPerimeter(2 * (getLength() + getWidth()));
 	}
 
 	@Override
