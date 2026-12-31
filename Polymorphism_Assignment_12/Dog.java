@@ -36,9 +36,9 @@ public class Dog extends Animal {
 	@Override
 	public void acceptAnimalData(Scanner sc) {
 		super.acceptAnimalData(sc);
+		sc.nextLine();
 		System.out.println("Enter breed of Dog");
 		setBreed(sc.nextLine());
-		sc.nextLine();
 		System.out.println("Is dog vaccinated");
 		setVaccinated(sc.nextBoolean());
 	}
