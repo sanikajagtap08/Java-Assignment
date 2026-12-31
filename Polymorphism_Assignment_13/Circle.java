@@ -37,10 +37,11 @@ public class Circle extends GeoShape {
 		super.acceptGeoData(sc);
 		System.out.println("Enter radius of circle");
 		setRadius(sc.nextDouble());
-		System.out.println("Enter diameter of circle");
-		setDiameter(sc.nextDouble());
 		sc.nextLine();
 
+		setDiameter(getRadius()*2);
+		setArea(Math.PI*getRadius()*getRadius());
+		setPerimeter(2*Math.PI*getRadius());
 	}
 
 	public void displayGeoData() {
