@@ -42,6 +42,8 @@ public class Triangle extends GeoShape {
 		setHeight(sc.nextDouble());
 		sc.nextLine();
 
+		setArea(0.5*getBase()*getHeight());
+		setPerimeter(3 * getBase());
 	}
 
 	@Override
