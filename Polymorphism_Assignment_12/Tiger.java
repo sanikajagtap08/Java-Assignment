@@ -37,6 +37,7 @@ public class Tiger extends Animal{
 	   super.acceptAnimalData(sc);
 	   System.out.println("Enter running speed of tiger");
 	   setRunningSpeed(sc.nextDouble());
+	   sc.nextLine();
 	   System.out.println("Sound of tiger");
 	   setSound(sc.nextLine());
    }
